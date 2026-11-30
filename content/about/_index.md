@@ -8,7 +8,7 @@ ShowBreadCrumbs: false
 
 Hi, I'm **Heli Patel**.
 
-I'm a Computer Science graduate with a background in Information Technology and an interest in building intelligent applications and reliable cloud-native systems.
+I have a Master's in Computer Science from Carleton University and I'm a Certified Kubernetes Administrator (CKA). I've worked as an information security engineer at Power Factors, as a cloud engineer co-op at SAP, and as a software engineer intern before that. I'm interested in building intelligent applications and reliable cloud-native systems.
 
 My engineering interests lie at the intersection of **MLOps, LLMOps, Cloud Engineering, and Kubernetes**. I enjoy working across the whole lifecycle of an application: designing and developing it, then deploying, monitoring, troubleshooting, and improving it.
 
@@ -39,14 +39,6 @@ Exploring how cloud-native applications can be deployed, scaled, monitored, and 
 - **Infrastructure & Automation:** Terraform, CI/CD, and infrastructure as code
 - **Observability:** Prometheus, Grafana, monitoring, and troubleshooting
 
-## Background
-
-At Carleton University, I worked on research into **detecting anomalies in databases through user behaviour**. The idea was to spot insider threats that firewalls and access rules can't catch. My part was setting up MediaWiki and MySQL on a Linux VM, collecting the database logs, and pre-processing them into user interaction patterns that could be used to build behaviour profiles. That work is a big part of why I care about monitoring and about understanding what "normal" looks like for a system.
-
-I also studied Human-Computer Interaction, including an expert usability evaluation of a large travel-booking site and a review of chatbot user experience. It taught me to always think about the person on the other side of the screen, and that a feature is only as good as how easy it is to use.
-
-Before that, I worked as a software developer in an IT organization.
-
 ## How I Approach Engineering
 
 I'm a hands-on learner. I prefer understanding the logic behind a system rather than simply learning commands or memorizing concepts.
@@ -58,6 +50,10 @@ I'm also continuously strengthening my software engineering fundamentals, system
 ## Beyond Engineering
 
 Outside of technology, I enjoy playing pickleball, exploring new places, and learning about things that challenge the way I think.
+
+## What I'm Looking For
+
+I'm looking for roles in **MLOps, cloud engineering, and infrastructure or platform engineering**, and I'm also open to DevOps roles. I can work remotely or hybrid, and I'm open to relocating.
 
 ## Let's Connect
 
