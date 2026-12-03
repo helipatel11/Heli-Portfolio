@@ -37,6 +37,10 @@ enableRobotsTXT = true
       name = "About"
       url = "/about/"
 
+    [[params.profileMode.buttons]]
+      name = "Résumé"
+      url = "/resume.pdf"
+
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/helipatel11"
