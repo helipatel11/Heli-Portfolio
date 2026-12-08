@@ -8,7 +8,7 @@ ShowBreadCrumbs: false
 
 Hi, I'm **Heli Patel**.
 
-I have a Master's in Computer Science from Carleton University and I'm a Certified Kubernetes Administrator (CKA). I've worked as an information security engineer at Power Factors, as a cloud engineer co-op at SAP, and as a software engineer intern before that. I'm interested in building intelligent applications and reliable cloud-native systems.
+I have a Master's in Computer Science from Carleton University, and I earned the Certified Kubernetes Administrator (CKA) certification in 2024. I've worked as an information security engineer at Power Factors, as a cloud engineer co-op at SAP, and as a software engineer intern before that. I'm interested in building intelligent applications and reliable cloud-native systems.
 
 My engineering interests lie at the intersection of **MLOps, LLMOps, Cloud Engineering, and Kubernetes**. I enjoy working across the whole lifecycle of an application: designing and developing it, then deploying, monitoring, troubleshooting, and improving it.
 
