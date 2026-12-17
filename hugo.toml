@@ -43,10 +43,6 @@ enableRobotsTXT = true
       url = "/resume.pdf"
 
   [[params.socialIcons]]
-    name = "email"
-    url = "mailto:heliakpatel@gmail.com"
-
-  [[params.socialIcons]]
     name = "github"
     url = "https://github.com/helipatel11"
 
