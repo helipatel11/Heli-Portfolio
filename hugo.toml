@@ -20,7 +20,7 @@ enableRobotsTXT = true
   [params.profileMode]
     enabled = true
     title = "Heli Patel"
-    subtitle = "MLOps · LLMOps · Cloud · Kubernetes. I build intelligent applications and reliable cloud-native systems, and document what I learn along the way."
+    subtitle = "MLOps · LLMOps · Cloud · Kubernetes  \n**Certified Kubernetes Administrator (CKA), earned 2024**  \nI build intelligent applications and reliable cloud-native systems, and document what I learn along the way."
     # imageUrl = "/images/profile.jpg"   # add a photo to static/images/ and uncomment
     # imageTitle = "Heli Patel"
     # imageWidth = 140
@@ -41,6 +41,10 @@ enableRobotsTXT = true
     [[params.profileMode.buttons]]
       name = "Résumé"
       url = "/resume.pdf"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:heliakpatel@gmail.com"
 
   [[params.socialIcons]]
     name = "github"
